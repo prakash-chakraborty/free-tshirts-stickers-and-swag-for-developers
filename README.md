@@ -278,6 +278,41 @@ How it looks | How to get?
 ---
 
 
+
+---
+
+## 📂 Swag Categories by Tech Domain
+
+Explore swag opportunities by technology domain.
+
+| Tech Domain | Projects |
+|---|---|
+| Cloud & DevOps | DigitalOcean, CircleCI, Codeship, InfraCloud |
+| Web Development | Gatsby, RedwoodJS, alligator.io, Jsbin |
+| Blockchain | Blockstack |
+| API & Backend | Kong, Hasura |
+| Open Source | FSFE, Opsdroid, NativeScript |
+| Developer Community | devRant, ImgBot |
+
+## 📅 Seasonal Availability
+
+| Event | Project | Status |
+|---|---|---|
+| Hacktoberfest 2020 | LoginRadius | Historical |
+| Hacktoberfest 2020 | Webiny | Historical |
+| Hacktoberfest 2021 | DigitalOcean | Historical |
+
+Note: These are historical campaigns, not confirmed current offers.
+
+## 🌍 Regional Availability
+
+| Project | Region | Status |
+|---|---|---|
+| Indeed | United States only | Mentioned in original listing |
+| Other projects | Not specified | Unverified |
+
+Please verify shipping availability through official sources before applying.
+
 ## Info
 
 Know about some cool new tshirts or stickers being given away? Raise a pull request with the link and I'll make sure it gets added.
@@ -287,4 +322,3 @@ Know about some cool new tshirts or stickers being given away? Raise a pull requ
 Checkout my other projects [here](https://github.com/Joonsang1994?tab=repositories).
 
 Thanks for visiting!
-
